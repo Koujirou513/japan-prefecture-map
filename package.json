@@ -1,0 +1,24 @@
+{
+  "name": "japan-prefecture-map",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data:fetch": "tsx scripts/fetch-raw.ts",
+    "data:build": "tsx scripts/build-data.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "exceljs": "^4.4.0",
+    "mapshaper": "^0.8.21",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
