@@ -25,6 +25,14 @@ npm run build      # 型チェック + 本番ビルド(dist/)
 - ランキング: 全国表示では47都道府県、県では県内の市町村、政令市では市内の区を、色分けの指標で並べる(高い順/低い順を切り替え、行をクリックで選択)
 - 選択状態は URL に入る(`#13` = 東京都、`#13101` = 千代田区、`#14100` = 横浜市の区の地図、`#14110` = 横浜市戸塚区)。最新年以外は年を前に付ける(`#2024` = 2024年の全国、`#2024/13101` = 2024年の千代田区)。Esc で1階層戻る
 
+開発サーバー・プレビューの URL は `http://localhost:5173/japan-prefecture-map/` のようにリポジトリ名のパス付きになる(GitHub Pages に合わせて `vite.config.ts` の `base` を設定しているため)。
+
+## 公開(GitHub Pages)
+
+`main` にプッシュすると GitHub Actions(`.github/workflows/deploy.yml`)がテスト・ビルドして GitHub Pages に公開する。
+初回だけ、リポジトリの Settings → Pages で Source を「GitHub Actions」にしておく。
+リポジトリ名を変えたときは `vite.config.ts` の `base` も合わせて変える。
+
 ## データ
 
 | 内容 | 出典 | 時点 | 利用条件 |
