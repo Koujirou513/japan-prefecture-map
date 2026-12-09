@@ -5,8 +5,8 @@
 import { rankBy, type Metric } from './stats.ts';
 import type { AreaStats } from './types.ts';
 
-/** 薄い → 濃い。明度が単調に下がる青系 */
-export const COLOR_STOPS: readonly string[] = ['#eaf2fb', '#c3daf0', '#8dbbe2', '#5596cf', '#2a6db3', '#0d4384'];
+/** 薄い → 濃い。明度が単調に下がる青系。最も薄い色も海(--sea)と見分けられる濃さにする */
+export const COLOR_STOPS: readonly string[] = ['#d4e4f3', '#b3cfe9', '#8dbbe2', '#5596cf', '#2a6db3', '#0d4384'];
 export const NO_DATA_COLOR = '#d6d9de';
 
 function parseHex(hex: string): [number, number, number] {

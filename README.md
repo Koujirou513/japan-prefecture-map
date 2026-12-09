@@ -3,6 +3,8 @@
 ブラウザで日本地図を表示し、都道府県 → 市区町村(政令指定都市は区)の順にクリックして人口統計を見る Web アプリ。
 サーバー・API キー不要の静的サイト(TypeScript + Vite)。仕様は [docs/SPEC.md](docs/SPEC.md)。
 
+公開ページ: https://koujirou513.github.io/japan-prefecture-map/
+
 ## 使い方
 
 ```bash
@@ -29,7 +31,7 @@ npm run build      # 型チェック + 本番ビルド(dist/)
 
 ## 公開(GitHub Pages)
 
-`main` にプッシュすると GitHub Actions(`.github/workflows/deploy.yml`)がテスト・ビルドして GitHub Pages に公開する。
+公開先は https://koujirou513.github.io/japan-prefecture-map/ 。`main` にプッシュすると GitHub Actions(`.github/workflows/deploy.yml`)がテスト・ビルドして GitHub Pages に公開する。
 初回だけ、リポジトリの Settings → Pages で Source を「GitHub Actions」にしておく。
 リポジトリ名を変えたときは `vite.config.ts` の `base` も合わせて変える。
 

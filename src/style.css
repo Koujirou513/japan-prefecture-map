@@ -4,8 +4,9 @@
   --text: #1d2330;
   --muted: #5f6878;
   --border: #d9dee6;
-  --sea: #e9f1f8;
-  --stroke: #ffffff;
+  /* 海は青系の色分けと混ざらない無彩色に近い色。陸の境界線は灰色で、海岸線も見えるようにする */
+  --sea: #e6e9ec;
+  --stroke: #8e9bab;
   --hover: #f2a33a;
   --selected: #d1432f;
   --accent: #2f6fb3;
@@ -137,7 +138,7 @@ button.secondary {
 
 .area {
   stroke: var(--stroke);
-  stroke-width: 0.8;
+  stroke-width: 0.6;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
   cursor: pointer;
